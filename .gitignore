@@ -1,0 +1,107 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+*.local
+
+# Node / JavaScript
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# Build / coverage
+dist/
+build/
+coverage/
+.cache/
+.parcel-cache/
+.turbo/
+
+# Backend
+backend/node_modules/
+backend/coverage/
+backend/.env
+backend/.env.*
+backend/uploads/
+
+# Frontend (Vite / React)
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/coverage/
+frontend/.vite/
+frontend/.env
+frontend/.env.*
+
+# Mobile (React Native)
+mobile/node_modules/
+mobile/coverage/
+mobile/.bundle/
+mobile/.metro-health-check*
+mobile/android/.gradle/
+mobile/android/app/build/
+mobile/android/build/
+mobile/android/local.properties
+mobile/android/*.iml
+mobile/android/.cxx/
+mobile/android/.kotlin/
+mobile/ios/build/
+mobile/ios/DerivedData/
+mobile/ios/Pods/
+mobile/ios/*.xcworkspace
+mobile/ios/xcuserdata/
+mobile/ios/.xcode.env.local
+mobile/*.keystore
+!mobile/debug.keystore
+mobile/*.jsbundle
+
+# React Native / Xcode / Android extras
+DerivedData/
+.gradle/
+local.properties
+*.hprof
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.xcuserstate
+
+# Fastlane
+**/fastlane/report.xml
+**/fastlane/Preview.html
+**/fastlane/screenshots
+**/fastlane/test_output
